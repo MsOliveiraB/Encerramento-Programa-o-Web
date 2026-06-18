@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de musicas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Cadastro de <span class="musica-span">músicas</span></h1>
+    <p>Cadastre suas músicas favoritas aqui!</p>
+
+
+     <form class="cadastro" id="formulario-musica">
+        
+
+        <label for="nome">
+            <h2>Nome da música:</h2>
+            <input type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite o nome da música"
+            required>
+        </label>
+
+        
+        <label for="album">
+            <h2>Álbum:</h2>
+            <input type="text"
+            id="album" 
+            name="album"
+            placeholder="Digite o nome do álbum"
+            required>
+        </label>
+
+        
+        <label for="artista">
+            <h2>Artista:</h2>
+            <input type="text"
+            id="artista" 
+            name="artista"
+            placeholder="Digite o nome do artista"
+            required>
+        </label>
+
+        
+        <h2>Capa da música/álbum:</h2>
+        
+
+        <div id="dropar-imagem">
+            <div id="text-hint">
+                <img src="music.png" height="140px" width="140px" alt="Ícone de música">
+            </div>
+            <img id="preview" alt="Preview da imagem">
+        </div>
+
+
+        <input type="file" id="file-input" accept="image/*" hidden>
+
+
+        <div class="botoes">
+            <button type="submit" id="confirmar">Cadastrar Música</button>
+            <button type="reset" id="limparForm">Limpar Campos</button>
+            <button type="button" id="limparTudo">Deletar Músicas</button>
+        </div>
+
+
+    </form>
+
+    <div id="musicas-container" class="musicas-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
